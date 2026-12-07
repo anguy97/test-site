@@ -13,7 +13,7 @@ permalink: /
     <a class="button-link" href="{{ '/research/' | relative_url }}">Explore research <span>↗</span></a>
     <a class="text-link" href="{{ '/cv/' | relative_url }}">View curriculum vitae</a>
   </div>
-  <div class="hero-mark" aria-hidden="true"><img src="/assets/andrew-nguy-headshot.jpg"></div>
+  <div class="hero-mark" aria-hidden="true"><img height="450" width="369" src="/assets/andrew-nguy-headshot.jpg"></div>
 </section>
 
 <section class="intro-grid section-pad">
