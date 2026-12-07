@@ -364,6 +364,17 @@ a{
     .hero{
         padding-top:75px;
         padding-bottom:75px;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .hero-image {
+        flex: none;
+        width: 100%;
+        text-align: left;
+    }
+    .hero-image img {
+        margin-left: 0;
+        max-width: 300px;
     }
     .hero-mark{
         display:none
