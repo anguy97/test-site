@@ -1,0 +1,14 @@
+title: "Andrew Nguy"
+name: "Andrew Nguy"
+description: "Andrew Nguy is a doctoral student in Religion at Princeton University specializing in Asian Religions and the study of Buddhist texts, ritual, and liturgy."
+url: ""
+baseurl: ""
+markdown: kramdown
+permalink: pretty
+include:
+  - _pages
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - files/Andrew_Nguy_CV_source.txt

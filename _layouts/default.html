@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.title == 'Home' %}{{ site.title }}{% else %}{{ page.title }} · {{ site.title }}{% endif %}</title>
+  <meta name="description" content="{{ page.description | default: site.description | escape }}">
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <a class="wordmark" href="{{ '/' | relative_url }}"><span class="wordmark-symbol">文</span><span>Andrew Nguy<small>Scholar · Translator</small></span></a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="{{ '/research/' | relative_url }}">Research</a>
+      <a href="{{ '/translations/' | relative_url }}">Translations</a>
+      <a href="{{ '/presentations/' | relative_url }}">Presentations</a>
+      <a href="{{ '/teaching-service/' | relative_url }}">Teaching & Service</a>
+      <a class="nav-cv" href="{{ '/cv/' | relative_url }}">CV <span>↗</span></a>
+    </nav>
+  </header>
+  <main>{{ content }}</main>
+  <footer class="site-footer">
+    <a class="footer-name" href="{{ '/' | relative_url }}">Andrew Nguy</a>
+    <p>Department of Religion · Princeton University</p>
+    <span class="footer-note">© {{ site.time | date: '%Y' }} Andrew Nguy</span>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,4 @@
+# This site asks all automated crawlers not to crawl or index its pages.
+# This is a voluntary request and does not block bots that ignore robots.txt.
+User-agent: *
+Disallow: /
