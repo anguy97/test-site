@@ -75,7 +75,26 @@ a{
     position:relative;
     min-height:610px;
     padding:115px clamp(24px,12vw,185px) 100px;
-    overflow:hidden
+    overflow:hidden;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 3rem;
+}
+.hero-content {
+    flex: 1;
+    min-width: 0;
+}
+.hero-image {
+    flex: 0 0 369px;
+    text-align: right;
+}
+.hero-image img {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-width: 369px;
+    margin-left: auto; 
 }.eyebrow,.date{font:10px var(--mono);
     letter-spacing:.13em;
     text-transform:uppercase;
@@ -345,25 +364,6 @@ a{
     .hero{
         padding-top:75px;
         padding-bottom:75px;
-        display: flex;
-        justify-content: space-between;
-        align-items: center;
-        gap: 3rem;
-    }
-    .hero-content {
-    flex: 1;
-    min-width: 0;
-    }
-    .hero-image {
-    flex: 0 0 369px;
-    text-align: right;
-    }
-    .hero-image img {
-    display: block;
-    width: 100%;
-    height: auto;
-    max-width: 369px;
-    margin-left: auto;
     }
     .hero-mark{
         display:none
