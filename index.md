@@ -13,7 +13,7 @@ permalink: /
     <a class="button-link" href="{{ '/research/' | relative_url }}">Explore research <span>↗</span></a>
     <a class="text-link" href="{{ '/cv/' | relative_url }}">View curriculum vitae</a>
   </div>
-  <div class="hero-mark" aria-hidden="true"><img src="/assets/andrew-nguy-headshot.jpg"></div>
+  <div><img src="/assets/andrew-nguy-headshot.jpg"></div>
 </section>
 
 <section class="intro-grid section-pad">
@@ -37,13 +37,13 @@ permalink: /
 <section class="highlights section-pad">
   <div class="section-heading"><p class="eyebrow">Selected highlights</p><h2>Research & recognition</h2></div>
   <div class="highlight-grid">
-    <article><p class="date">2026–2027</p><h3>Bayard Henry Graduate Fellowship</h3><p>Princeton Graduate School</p></article>
-    <article><p class="date">2024</p><h3>Preaching Rituals as a Liturgical Category</h3><p>Presented at the International Conference on Chinese Buddhist Rituals and Spiritual Life in Asia, Singapore.</p></article>
-    <article><p class="date">2023</p><h3>Prize for Excellence in Buddhist Studies</h3><p>Khyentse Foundation, awarded for the M.A. thesis at Yale University.</p></article>
+    <article><p class="date">2026–2027</p><h3>Bayard Henry Graduate Fellowship</h3><p>Princeton University</p></article>
+    <article><p class="date">2023</p><h3>Khyentse Foundation Award for Excellence in Buddhist Studies</h3><p>Yale University.</p></article>
+    <article><p class="date">2015–2019</p><h3>QuestBridge National College Match</h3><p>Pomona College</p></article>
   </div>
 </section>
 
 <section class="contact-band section-pad">
   <div><p class="eyebrow">Get in touch</p><h2>Academic exchange<br>and conversation.</h2></div>
-  <p class="hero-copy">For academic correspondence, please contact me through my department page at <a href="https://religion.princeton.edu/people/andrew-nguy">Princeton University</a>.</p>
+  <p class="hero-copy">I am always happy to chat about research and the trajectory of a graduate student in the humanities. Please contact me through my department page at <a href="https://religion.princeton.edu/people/andrew-nguy">Princeton University</a>.</p>
 </section>
