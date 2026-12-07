@@ -6,7 +6,7 @@ permalink: /
 
 <section class="hero">
   <div class="hero-content">
-    <p class="eyebrow">Asian Religions · Buddhist Studies</p>
+    <p class="eyebrow">Asian Religions · Buddhist Studies · Late-Imperial China</p>
     <h1>Andrew<br>Nguy</h1>
     <p class="hero-deck">
       Doctoral student in Religion at Princeton University
@@ -25,7 +25,7 @@ permalink: /
   </div>
   <div class="hero-image">
     <img
-      src="{{ '/assets/andrew-nguy-headshot.jpg' | relative_url }}"
+      src="{{ '/assets/images/andrew-nguy-headshot.jpg' | relative_url }}"
       alt="Andrew Nguy">
   </div>
 
@@ -52,7 +52,7 @@ permalink: /
 <section class="highlights section-pad">
   <div class="section-heading"><p class="eyebrow">Selected highlights</p><h2>Grants & Fellowships</h2></div>
   <div class="highlight-grid">
-    <article><p class="date">2026–2027</p><h3>Bayard Henry Graduate Fellowship</h3><p>Princeton University</p></article>
+    <article><p class="date">2026</p><h3>Bayard Henry Graduate Fellowship</h3><p>Princeton University</p></article>
     <article><p class="date">2023</p><h3>Khyentse Award in Buddhist Studies</h3><p>Yale University</p></article>
     <article><p class="date">2019</p><h3>Fulbright U.S. Student Award</h3><p>Fujian Normal University</p></article>
     <article><p class="date">2015</p><h3>QuestBridge National College Match</h3><p>Pomona College</p></article>
