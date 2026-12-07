@@ -5,31 +5,24 @@ permalink: /
 ---
 
 <section class="hero">
-
   <div class="hero-content">
     <p class="eyebrow">Asian Religions · Buddhist Studies</p>
-
     <h1>Andrew<br>Nguy</h1>
-
     <p class="hero-deck">
       Doctoral student in Religion at Princeton University
     </p>
-
     <p class="hero-copy">
       I think a lot about Buddhist rituals.
     </p>
-
     <div class="hero-links">
       <a class="button-link" href="{{ '/research/' | relative_url }}">
         Explore research <span>↗</span>
       </a>
-
       <a class="text-link" href="{{ '/cv/' | relative_url }}">
         View curriculum vitae
       </a>
     </div>
   </div>
-
   <div class="hero-image">
     <img
       src="{{ '/assets/andrew-nguy-headshot.jpg' | relative_url }}"
@@ -57,11 +50,12 @@ permalink: /
 </section>
 
 <section class="highlights section-pad">
-  <div class="section-heading"><p class="eyebrow">Selected highlights</p><h2>Research & recognition</h2></div>
+  <div class="section-heading"><p class="eyebrow">Selected highlights</p><h2>Grants & Fellowships</h2></div>
   <div class="highlight-grid">
     <article><p class="date">2026–2027</p><h3>Bayard Henry Graduate Fellowship</h3><p>Princeton University</p></article>
-    <article><p class="date">2023</p><h3>Khyentse Foundation Award for Excellence in Buddhist Studies</h3><p>Yale University.</p></article>
-    <article><p class="date">2015–2019</p><h3>QuestBridge National College Match</h3><p>Pomona College</p></article>
+    <article><p class="date">2023</p><h3>Khyentse Award in Buddhist Studies</h3><p>Yale University</p></article>
+    <article><p class="date">2019</p><h3>Fulbright U.S. Student Award</h3><p>Fujian Normal University</p></article>
+    <article><p class="date">2015</p><h3>QuestBridge National College Match</h3><p>Pomona College</p></article>
   </div>
 </section>
 
