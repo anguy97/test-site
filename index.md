@@ -5,22 +5,37 @@ permalink: /
 ---
 
 <section class="hero">
-  <p class="eyebrow"> Asian Religions · Buddhist Studies</p>
-  <h1>Andrew<br>Nguy</h1>
-  <p class="hero-deck">Doctoral student in Religion at Princeton University</p>
-  <p class="hero-copy">I think a lot about Buddhist rituals.</p>
-  <div class="hero-links">
-    <a class="button-link" href="{{ '/research/' | relative_url }}">Explore research <span>↗</span></a>
-    <a class="text-link" href="{{ '/cv/' | relative_url }}">View curriculum vitae</a>
+
+  <div class="hero-content">
+    <p class="eyebrow">Asian Religions · Buddhist Studies</p>
+
+    <h1>Andrew<br>Nguy</h1>
+
+    <p class="hero-deck">
+      Doctoral student in Religion at Princeton University
+    </p>
+
+    <p class="hero-copy">
+      I think a lot about Buddhist rituals.
+    </p>
+
+    <div class="hero-links">
+      <a class="button-link" href="{{ '/research/' | relative_url }}">
+        Explore research <span>↗</span>
+      </a>
+
+      <a class="text-link" href="{{ '/cv/' | relative_url }}">
+        View curriculum vitae
+      </a>
+    </div>
   </div>
+
   <div class="hero-image">
     <img
-      src="{{ '/assets/images/andrew-nguy-headshot.jpg' | relative_url }}"
-      alt="Andrew Nguy"
-      width="369"
-      height="450"
-    >
+      src="{{ '/assets/andrew-nguy-headshot.jpg' | relative_url }}"
+      alt="Andrew Nguy">
   </div>
+
 </section>
 
 <section class="intro-grid section-pad">
