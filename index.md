@@ -15,7 +15,7 @@ permalink: /
   </div>
   <div class="hero-image">
     <img
-      src="{{ '/assets/andrew-nguy-headshot.jpg' | relative_url }}"
+      src="{{ '/assets/images/andrew-nguy-headshot.jpg' | relative_url }}"
       alt="Andrew Nguy"
     >
   </div>
