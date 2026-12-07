@@ -6,14 +6,14 @@ permalink: /
 
 <section class="hero">
   <p class="eyebrow"> Asian Religions · Buddhist Studies</p>
-  <h1>Andrew<br><em>Nguy</em></h1>
+  <h1>Andrew<br>Nguy</h1>
   <p class="hero-deck">Doctoral student in Religion at Princeton University</p>
-  <p class="hero-copy">I study Buddhist traditions in East Asia, with interests in Chinese Buddhist ritual, liturgy, and the histories of texts and religious practice.</p>
+  <p class="hero-copy">I think a lot about Buddhist rituals.</p>
   <div class="hero-links">
     <a class="button-link" href="{{ '/research/' | relative_url }}">Explore research <span>↗</span></a>
     <a class="text-link" href="{{ '/cv/' | relative_url }}">View curriculum vitae</a>
   </div>
-  <div><img src="/assets/andrew-nguy-headshot.jpg"></div>
+  <div class="hero-mark" aria-hidden="true"><img src="/assets/andrew-nguy-headshot.jpg"></div>
 </section>
 
 <section class="intro-grid section-pad">
@@ -45,5 +45,5 @@ permalink: /
 
 <section class="contact-band section-pad">
   <div><p class="eyebrow">Get in touch</p><h2>Academic exchange<br>and conversation.</h2></div>
-  <p class="hero-copy">I am always happy to chat about research and the trajectory of a graduate student in the humanities. Please contact me through my department page at <a href="https://religion.princeton.edu/people/andrew-nguy">Princeton University</a>.</p>
+  <p class="hero-copy">I am always happy to chat about research and life in the American academy. Please contact me through my department page at <a href="https://religion.princeton.edu/people/andrew-nguy">Princeton University</a>.</p>
 </section>
