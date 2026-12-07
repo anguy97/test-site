@@ -17,6 +17,8 @@ permalink: /
     <img
       src="{{ '/assets/images/andrew-nguy-headshot.jpg' | relative_url }}"
       alt="Andrew Nguy"
+      width="369"
+      height="450"
     >
   </div>
 </section>
